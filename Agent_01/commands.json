@@ -1,0 +1,48 @@
+{
+  "applications": {
+    "calculator": {
+      "open": "calc.exe",
+      "close": "calculator"
+    },
+    "notepad": {
+      "open": "notepad.exe",
+      "close": "notepad"
+    }
+  },
+  "custom_commands": [
+    {
+      "phrases": ["hello agent", "hello"],
+      "match": "exact",
+      "action": "speak",
+      "response": "Hello. How can I help?"
+    },
+    {
+      "phrases": ["open news", "show news"],
+      "match": "exact",
+      "action": "open_url",
+      "url": "https://news.google.com",
+      "response": "Opening the news."
+    },
+    {
+      "phrases": ["open project folder"],
+      "match": "exact",
+      "action": "open_folder",
+      "path": "C:\\repository\\AI_Agent",
+      "response": "Opening the project folder."
+    },
+    {
+      "phrases": ["open aljazeera", "open al jazeera", "show aljazeera", "show al jazeera"],
+      "match": "exact",
+      "action": "open_url",
+      "url": "https://www.aljazeera.com",
+      "response": "Opening Aljazeera."
+    },
+    {
+      "phrases": ["open Junaid YT", "open Junaid YouTube", "show Junaid YT", "show Junaid YouTube"],
+      "match": "exact",
+      "action": "open_url",
+      "url": "https://www.youtube.com/@Junaid_10J/shorts",
+      "response": "Opening Junaid's YouTube channel."
+    }
+  ]
+}
